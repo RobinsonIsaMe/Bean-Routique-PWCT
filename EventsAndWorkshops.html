@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bean Boutique - Events & Workshops</title>
+
+    <link rel="stylesheet" href="cssStyle.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="header">
+
+            <h1>Bean Boutique</h1>
+
+            <div class="logo">
+                <img src="Images/BeanBoutiqueLogo.png"
+                     alt="Bean Boutique Logo">
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
+                <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
+                <li><a href="EventsAndWorkshops.html">Events & Workshops</a></li>
+                <li><a href="ShoppingCart.html">Shopping Cart</a></li>
+                <li><a href="OffersAndSubscriptions.html">Offers & Subscriptions</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="eventsPage">
+
+        <!-- Introduction -->
+        <section class="eventsIntroduction">
+
+            <h2>Discover, Learn & Enjoy Coffee</h2>
+
+            <p>
+                At Bean Boutique, coffee is more than just a drink.
+                Join our events and workshops to discover new flavours,
+                learn brewing techniques and connect with fellow coffee lovers.
+            </p>
+
+        </section>
+
+
+        <!-- Events and Workshops -->
+        <section class="eventsCatalogue">
+
+            <h2>Upcoming Events & Workshops</h2>
+
+            <p class="eventsSubtitle">
+                Find your next coffee experience!
+            </p>
+
+
+            <div class="eventsGrid">
+
+                <!-- Event 1 -->
+                <article class="eventCard">
+
+                    <img src="Images/Coffee Tasting.jpg"
+                         alt="Coffee tasting session with different coffee beans">
+
+                    <div class="eventDetails">
+
+                        <span class="eventType">Coffee Event</span>
+
+                        <h3>Coffee Tasting Experience</h3>
+
+                        <p>
+                            Explore different coffee beans, aromas and flavours.
+                            Discover how coffee origins influence the taste of
+                            every cup.
+                        </p>
+
+                        <div class="eventInformation">
+                            <p><strong>Date:</strong> 9 January 2027</p>
+                            <p><strong>Time:</strong> 10:00 AM - 11:30 AM</p>
+                            <p><strong>Duration:</strong> 1.5 hours</p>
+                            <p><strong>Price:</strong> MMK 12,000</p>
+                        </div>
+
+                        <button class="registerButton"
+                                type="button"
+                                onclick="selectEvent('Coffee Tasting Experience')">
+                            Register Now
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Event 2 -->
+                <article class="eventCard">
+
+                    <img src="Images/Latte Art Workshop.jpg"
+                         alt="Barista creating latte art">
+
+                    <div class="eventDetails">
+
+                        <span class="eventType">Coffee Workshop</span>
+
+                        <h3>Latte Art Workshop</h3>
+
+                        <p>
+                            Learn how to steam milk and create beautiful latte
+                            art patterns, including hearts, tulips and rosettas.
+                        </p>
+
+                        <div class="eventInformation">
+                            <p><strong>Date:</strong> 16 January 2027</p>
+                            <p><strong>Time:</strong> 1:00 PM - 3:00 PM</p>
+                            <p><strong>Duration:</strong> 2 hours</p>
+                            <p><strong>Price:</strong> MMK 20,000</p>
+                        </div>
+
+                        <button class="registerButton"
+                                type="button"
+                                onclick="selectEvent('Latte Art Workshop')">
+                            Register Now
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Event 3 -->
+                <article class="eventCard">
+
+                    <img src="Images/Espresso Workshop.jpg"
+                         alt="Espresso being prepared using a coffee machine">
+
+                    <div class="eventDetails">
+
+                        <span class="eventType">Coffee Workshop</span>
+
+                        <h3>Espresso Brewing Basics</h3>
+
+                        <p>
+                            Learn the fundamentals of espresso preparation,
+                            including grinding, tamping and extraction.
+                        </p>
+
+                        <div class="eventInformation">
+                            <p><strong>Date:</strong> 23 January 2027</p>
+                            <p><strong>Time:</strong> 10:00 AM - 12:00 PM</p>
+                            <p><strong>Duration:</strong> 2 hours</p>
+                            <p><strong>Price:</strong> MMK 18,000</p>
+                        </div>
+
+                        <button class="registerButton"
+                                type="button"
+                                onclick="selectEvent('Espresso Brewing Basics')">
+                            Register Now
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Event 4 -->
+                <article class="eventCard">
+
+                    <img src="Images/Manual Brewing.jpg"
+                         alt="Pour-over coffee brewing with a coffee dripper">
+
+                    <div class="eventDetails">
+
+                        <span class="eventType">Coffee Workshop</span>
+
+                        <h3>Mastering Manual Brewing</h3>
+
+                        <p>
+                            Discover pour-over brewing and learn how grind size,
+                            water temperature and pouring techniques affect flavour.
+                        </p>
+
+                        <div class="eventInformation">
+                            <p><strong>Date:</strong> 30 January 2027</p>
+                            <p><strong>Time:</strong> 2:00 PM - 3:30 PM</p>
+                            <p><strong>Duration:</strong> 1.5 hours</p>
+                            <p><strong>Price:</strong> MMK 15,000</p>
+                        </div>
+
+                        <button class="registerButton"
+                                type="button"
+                                onclick="selectEvent('Mastering Manual Brewing')">
+                            Register Now
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Event 5 -->
+                <article class="eventCard">
+
+                    <img src="Images/Coffee Book Club.jpg"
+                         alt="Books and coffee on a cafe table">
+
+                    <div class="eventDetails">
+
+                        <span class="eventType">Community Event</span>
+
+                        <h3>Coffee & Book Club</h3>
+
+                        <p>
+                            Relax with a good book, enjoy a café drink and
+                            share interesting conversations with other
+                            coffee lovers.
+                        </p>
+
+                        <div class="eventInformation">
+                            <p><strong>Date:</strong> 6 February 2027</p>
+                            <p><strong>Time:</strong> 2:00 PM - 4:00 PM</p>
+                            <p><strong>Duration:</strong> 2 hours</p>
+                            <p><strong>Price:</strong> Free</p>
+                        </div>
+
+                        <button class="registerButton"
+                                type="button"
+                                onclick="selectEvent('Coffee & Book Club')">
+                            Register Now
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Registration Form -->
+        <section class="eventRegistration" id="registration">
+
+            <h2>Register for an Event</h2>
+
+            <p>
+                Interested in joining us?
+                Fill in the form below to register for your chosen activity.
+            </p>
+
+
+            <form action="mailto:your-email@example.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <div class="registrationForm">
+
+                    <div class="formGroup">
+
+                        <label for="firstName">First Name</label>
+
+                        <input type="text"
+                               id="firstName"
+                               name="First Name"
+                               placeholder="Enter your first name"
+                               required>
+
+                    </div>
+
+
+                    <div class="formGroup">
+
+                        <label for="lastName">Last Name</label>
+
+                        <input type="text"
+                               id="lastName"
+                               name="Last Name"
+                               placeholder="Enter your last name"
+                               required>
+
+                    </div>
+
+
+                    <div class="formGroup">
+
+                        <label for="email">Email Address</label>
+
+                        <input type="email"
+                               id="email"
+                               name="Email Address"
+                               placeholder="example@email.com"
+                               required>
+
+                    </div>
+
+
+                    <div class="formGroup">
+
+                        <label for="selectedEvent">Choose an Event</label>
+
+                        <select id="selectedEvent"
+                                name="Selected Event"
+                                required>
+
+                            <option value="">Select an event</option>
+
+                            <option value="Coffee Tasting Experience">
+                                Coffee Tasting Experience
+                            </option>
+
+                            <option value="Latte Art Workshop">
+                                Latte Art Workshop
+                            </option>
+
+                            <option value="Espresso Brewing Basics">
+                                Espresso Brewing Basics
+                            </option>
+
+                            <option value="Mastering Manual Brewing">
+                                Mastering Manual Brewing
+                            </option>
+
+                            <option value="Coffee & Book Club">
+                                Coffee & Book Club
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit" class="submitRegistration">
+                        Submit Registration
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p class="registrationNote">
+                We look forward to seeing you at Bean Boutique!
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footerContent">
+
+            <div class="footerBrand">
+
+                <h2>Bean Boutique</h2>
+
+                <p>Discover the joy of coffee, one cup at a time.</p>
+
+            </div>
+
+
+            <div class="footerLinks">
+
+                <h3>Quick Links</h3>
+
+                <a href="Home.html">Home</a>
+                <a href="CoffeeSelection.html">Coffee Selection</a>
+                <a href="BrewingEquipment.html">Brewing Equipment</a>
+                <a href="EventsAndWorkshops.html">Events & Workshops</a>
+                <a href="ShoppingCart.html">Shopping Cart</a>
+                <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Bean Boutique. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Event Selection Script -->
+    <script>
+
+        function selectEvent(eventName) {
+
+            const eventDropdown = document.getElementById("selectedEvent");
+
+            eventDropdown.value = eventName;
+
+            document.getElementById("registration").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>

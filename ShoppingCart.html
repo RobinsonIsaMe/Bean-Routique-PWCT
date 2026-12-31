@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bean Boutique - Shopping Cart</title>
+
+    <link rel="stylesheet" href="cssStyle.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+    <div class="header">
+
+        <h1>Bean Boutique</h1>
+
+        <div class="logo">
+            <img src="Images/BeanBoutiqueLogo.png"
+                 alt="Bean Boutique Logo">
+        </div>
+
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
+            <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
+            <li><a href="EventsAndWorkshops.html">Events & Workshops</a></li>
+            <li><a href="ShoppingCart.html">Shopping Cart</a></li>
+            <li><a href="OffersAndSubscriptions.html">Offers & Subscriptions</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+
+    <!-- Shopping Cart -->
+    <main class="shoppingCartPage">
+
+        <section class="cartIntroduction">
+            <h2>Your Shopping Basket</h2>
+
+            <p>
+                Your favourite coffee and brewing essentials,
+                all in one place.
+            </p>
+        </section>
+
+
+        <!-- Empty Cart Message -->
+        <section id="emptyCart" class="emptyCart">
+            <h3>Your basket is currently empty.</h3>
+
+            <p>
+                Looks like you haven't added anything yet.
+                Explore our products and find something you love!
+            </p>
+
+            <a href="CoffeeSelection.html" class="continueShoppingButton">
+                Explore Coffee
+            </a>
+        </section>
+
+
+        <!-- Cart Content -->
+        <section id="cartContent" class="cartLayout">
+
+            <div class="cartProductSection">
+
+                <h3>Basket Items</h3>
+
+                <div id="cartItems">
+                    <!-- JavaScript displays cart products here -->
+                </div>
+
+                <a href="CoffeeSelection.html" class="continueShoppingLink">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+
+            <!-- Order Summary -->
+            <aside class="cartSummary">
+
+                <h3>Order Summary</h3>
+
+                <div class="summaryRow">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">MMK 0</span>
+                </div>
+
+                <div class="summaryRow">
+                    <span>Delivery</span>
+                    <span>Not included</span>
+                </div>
+
+                <hr>
+
+                <div class="summaryRow totalRow">
+                    <strong>Total</strong>
+                    <strong id="cartTotal">MMK 0</strong>
+                </div>
+
+                <button id="checkoutButton" class="checkoutButton">
+                    Proceed to Checkout
+                </button>
+
+                <p class="checkoutNote">
+                    This is a demonstration checkout.
+                    No actual payment will be made.
+                </p>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+    <div class="footerContent">
+
+        <div class="footerBrand">
+            <h2>Bean Boutique</h2>
+            <p>Discover the joy of coffee, one cup at a time.</p>
+        </div>
+
+        <div class="footerLinks">
+
+            <h3>Quick Links</h3>
+
+            <a href="Home.html">Home</a>
+            <a href="CoffeeSelection.html">Coffee Selection</a>
+            <a href="BrewingEquipment.html">Brewing Equipment</a>
+            <a href="EventsAndWorkshops.html">Events & Workshops</a>
+            <a href="ShoppingCart.html">Shopping Cart</a>
+            <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 Bean Boutique. All rights reserved.
+    </p>
+
+</footer>
+
+
+    <script src="shoppingCart.js"></script>
+
+</body>
+</html>

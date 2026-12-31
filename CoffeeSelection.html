@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+
+<html>
+<head>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Links -->
+
+    <link rel="stylesheet" href="cssStyle.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script src="shoppingCart.js" defer></script>
+
+    <!-- Title -->
+
+    <title>Bean Boutique - Coffee Selection</title>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+   
+        <div class="header">
+        
+            <h1>Bean Boutique</h1>
+
+            <div class="logo">
+            
+                <img src="Images/BeanBoutiqueLogo.png" alt="Bean Boutique Logo">
+
+            </div>
+
+        </div>
+   
+        <!-- The Navigation Bar -->
+
+        <nav>
+        
+            <ul>
+                
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
+                <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
+                <li><a href="EventsAndWorkshops.html">Events & Workshops</a></li>
+                <li><a href="ShoppingCart.html">Shopping Cart</a></li>
+                <li><a href="OffersAndSubscriptions.html">Offers & Subscriptions</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="coffeeCatalogue">
+
+            <section class="coffeeSearch">
+
+            	<div class="categoryFilters">
+
+    				<button class="filterButton active" data-filter="all">All</button>
+
+    				<button class="filterButton" data-filter="beans">Coffee Beans</button>
+
+    				<button class="filterButton" data-filter="drinks">Prepared Drinks</button>
+
+				</div>
+
+    	        <h2>Find Your Favourite Coffee</h2>
+                <p>Search our collection by coffee name.</p>
+
+    			<input type="search"
+        			id="coffeeSearch"
+       				placeholder="Search for coffee..."
+        			aria-label="Search coffee products">
+			</section>
+
+            <h2>Our Coffee Collection</h2>
+
+        	<div class="productGrid">
+
+                <!-- Arabica Coffee Beans -->
+
+               	<div class="productCard" 
+                    data-name="Arabica Coffee Beans" 
+                    data-category="beans">
+            		
+            		<img src="Images/Arabica Coffee Beans.jpg" alt="Arabica coffee beans">
+
+                	<h3>Arabica Coffee Beans</h3>
+                	<p class="productCategory">Coffee Beans</p>
+                	<p>Rich aroma with a smooth and balanced flavour.</p>
+                	<p class="productPrice">MMK 00,000</p>
+
+                    <button class="addToCartButton"
+                            data-id="arabica-beans"
+                            data-name="Arabica Coffee Beans"
+                            data-price="25000"
+                            data-image="Images/Arabica Coffee Beans.jpg">
+
+                            Add to Cart
+                    </button>
+        		
+                </div>
+
+                <!-- Espresso Blend -->
+
+                <div class="productCard" 
+                    data-name="Espresso Blend"
+                    data-category="beans">
+                    
+                    <img src="Images/Espresso Card.jpg" alt="Fresh espresso coffee">
+
+                    <h3>Espresso Blend</h3>
+                    <p class="productCategory">Coffee Beans</p>
+                    <p>A bold blend for a strong and flavourful coffee.</p>
+                    <p class="productPrice">MMK 00,000</p>
+
+                    <button class="addToCartButton"
+                            data-id="espresso-blend"
+                            data-name="Espresso Blend"
+                            data-price="28000"
+                            data-image="Images/Espresso Card.jpg">
+                                
+                            Add to Cart
+                    </button>
+
+                </div>
+
+                <!-- Classic Latte -->
+
+                <div class="productCard" 
+                    data-name="Classic Latte" 
+                    data-category="drinks">
+                    
+                    <img src="Images/Latte Coffee.jpg" alt="Classic latte with milk foam">
+
+                    <h3>Classic Latte</h3>
+                    <p class="productCategory">Prepared Drinks</p>
+                    <p>Smooth espresso combined with creamy steamed milk.</p>
+                    <p class="productPrice">MMK 00,000</p>
+
+                    <button class="addToCartButton"
+                            data-id="classic-latte"
+                            data-name="Classic Latte"
+                            data-price="8000"
+                            data-image="Images/Latte Coffee.jpg">
+            
+                            Add to Cart
+                    </button>
+
+                </div>
+
+                <!-- Cappccino -->
+
+                <div class="productCard" 
+                    data-name="Cappuccino" 
+                    data-category="drinks">
+                    <img src="Images/Cappuccino Card.jpg" alt="Cappuccino topped with milk foam">
+
+                    <h3>Cappuccino</h3>
+                    <p class="productCategory">Prepared Drinks</p>
+                    <p>A classic coffee with espresso, steamed milk and foam.</p>
+                    <p class="productPrice">MMK 00,000</p>
+
+                    <button class="addToCartButton"
+                            data-id="cappuccino"
+                            data-name="Cappuccino"
+                            data-price="9000"
+                            data-image="Images/Cappuccino Card.jpg">
+                                
+                            Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <div class="footerContent">
+
+            <div class="footerBrand">
+                <h2>Bean Boutique</h2>
+                <p>Discover the joy of coffee, one cup at a time.</p>
+            </div>
+
+            <div class="footerLinks">
+                <h3>Quick Links</h3>
+                <a href="Home.html">Home</a>
+                <a href="CoffeeSelection.html">Coffee Selection</a>
+                <a href="BrewingEquipment.html">Brewing Equipment</a>
+                <a href="EventsAndWorkshops.html">Events & Workshops</a>
+                <a href="ShoppingCart.html">Shopping Cart</a>
+                <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Bean Boutique. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script>
+
+    $(document).ready(function() {
+
+        let selectedCategory = "all";
+
+        function filterProducts() {
+
+            let searchText = $("#coffeeSearch").val().toLowerCase();
+
+            $(".productCard").each(function() {
+
+                let productName = $(this).data("name").toLowerCase();
+                let productCategory = $(this).data("category");
+
+                let matchesSearch = productName.includes(searchText);
+
+                let matchesCategory =
+                    selectedCategory === "all" ||
+                    productCategory === selectedCategory;
+
+                if (matchesSearch && matchesCategory) {
+                    $(this).stop(true, true).fadeIn(200);
+                } else {
+                    $(this).stop(true, true).fadeOut(200);
+                }
+
+            });
+
+        }
+
+        $("#coffeeSearch").on("input", function() {
+            filterProducts();
+        });
+
+        $(".filterButton").on("click", function() {
+
+            selectedCategory = $(this).data("filter");
+
+            $(".filterButton").removeClass("active");
+            $(this).addClass("active");
+
+            filterProducts();
+
+        });
+
+    });
+
+    </script>
+
+</body>
+</html>

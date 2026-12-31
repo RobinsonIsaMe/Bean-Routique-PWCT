@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bean Boutique - Offers & Subscriptions</title>
+
+    <link rel="stylesheet" href="cssStyle.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="header">
+
+            <h1>Bean Boutique</h1>
+
+            <div class="logo">
+                <img src="Images/BeanBoutiqueLogo.png"
+                     alt="Bean Boutique Logo">
+            </div>
+
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
+                <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
+                <li><a href="EventsAndWorkshops.html">Events & Workshops</a></li>
+                <li><a href="ShoppingCart.html">Shopping Cart</a></li>
+                <li><a href="OffersAndSubscriptions.html">Offers & Subscriptions</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="offersPage">
+
+        <!-- Introduction -->
+        <section class="offersIntroduction">
+
+            <h2>A Little More Coffee, A Lot More Joy</h2>
+
+            <p>
+                Enjoy special deals, discover new flavours and become
+                part of the Bean Boutique coffee community.
+                There is always something special brewing!
+            </p>
+
+        </section>
+
+
+        <!-- Promotional Offers -->
+        <section class="promotionalOffers">
+
+            <h2>Special Offers</h2>
+
+            <p class="offersSubtitle">
+                Treat yourself to something special.
+            </p>
+
+
+            <div class="offersGrid">
+
+                <!-- Offer 1 -->
+                <article class="offerCard">
+
+                    <img src="Images/First Sip Discount.jpg"
+                         alt="Freshly prepared coffee cup">
+
+                    <div class="offerDetails">
+
+                        <span class="offerLabel">New Customers</span>
+
+                        <h3>First Sip Discount</h3>
+
+                        <p>
+                            New to Bean Boutique?
+                            Enjoy 10% off your first coffee order
+                            and discover your new favourite blend.
+                        </p>
+
+                        <p class="offerHighlight">
+                            Save 10% on your first order!
+                        </p>
+
+                        <a href="CoffeeSelection.html" class="offerButton">
+                            Explore Coffee
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Offer 2 -->
+                <article class="offerCard">
+
+                    <img src="Images/Coffee Bundle.jpg"
+                         alt="Two bags of coffee beans">
+
+                    <div class="offerDetails">
+
+                        <span class="offerLabel">Bundle Deal</span>
+
+                        <h3>Coffee Lover Bundle</h3>
+
+                        <p>
+                            Can't choose just one?
+                            Purchase two coffee bags together
+                            and enjoy a special bundle discount.
+                        </p>
+
+                        <p class="offerHighlight">
+                            Save 10% when buying two bags!
+                        </p>
+
+                        <a href="CoffeeSelection.html" class="offerButton">
+                            Shop Coffee
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Offer 3 -->
+                <article class="offerCard">
+
+                    <img src="Images/Subscriber Special.jpg"
+                         alt="Specialty coffee beans prepared for subscribers">
+
+                    <div class="offerDetails">
+
+                        <span class="offerLabel">Members Only</span>
+
+                        <h3>Subscriber Special</h3>
+
+                        <p>
+                            Become a member and enjoy exclusive
+                            monthly coffee selections, special
+                            discounts and member-only experiences.
+                        </p>
+
+                        <p class="offerHighlight">
+                            Exclusive subscriber benefits!
+                        </p>
+
+                        <a href="#subscriptionPlans" class="offerButton">
+                            View Memberships
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Subscription Plans -->
+        <section class="subscriptionSection" id="subscriptionPlans">
+
+            <h2>Bean Boutique Membership</h2>
+
+            <p class="offersSubtitle">
+                Choose your membership and make every month a little more special.
+            </p>
+
+
+            <div class="subscriptionGrid">
+
+                <!-- Basic Plan -->
+                <article class="subscriptionCard">
+
+                    <div class="subscriptionHeader">
+                        <h3>Basic</h3>
+                        <p>For casual coffee lovers</p>
+                    </div>
+
+                    <div class="subscriptionPrice">
+                        <h2>MMK 15,000</h2>
+                        <span> / month</span>
+                    </div>
+
+                    <ul>
+                        <li>1 coffee bag every month</li>
+                        <li>5% discount on products</li>
+                        <li>Monthly coffee updates</li>
+                        <li>Access to member promotions</li>
+                    </ul>
+
+                    <a href="#subscriptionContact"
+                       class="subscriptionButton"
+                       onclick="selectPlan('Basic')">
+                        Choose Basic
+                    </a>
+
+                </article>
+
+
+                <!-- Premium Plan -->
+                <article class="subscriptionCard featuredPlan">
+
+                    <div class="popularLabel">Most Popular</div>
+
+                    <div class="subscriptionHeader">
+                        <h3>Premium</h3>
+                        <p>For regular coffee enthusiasts</p>
+                    </div>
+
+                    <div class="subscriptionPrice">
+                        <h2>MMK 28,000</h2>
+                        <span> / month</span>
+                    </div>
+
+                    <ul>
+                        <li>2 coffee bags every month</li>
+                        <li>10% discount on products</li>
+                        <li>Early access to new blends</li>
+                        <li>Priority access to workshops</li>
+                    </ul>
+
+                    <a href="#subscriptionContact"
+                       class="subscriptionButton"
+                       onclick="selectPlan('Premium')">
+                        Choose Premium
+                    </a>
+
+                </article>
+
+
+                <!-- Deluxe Plan -->
+                <article class="subscriptionCard">
+
+                    <div class="subscriptionHeader">
+                        <h3>Deluxe</h3>
+                        <p>For dedicated coffee lovers</p>
+                    </div>
+
+                    <div class="subscriptionPrice">
+                        <h2>MMK 45,000</h2>
+                        <span> / month</span>
+                    </div>
+
+                    <ul>
+                        <li>3 coffee bags every month</li>
+                        <li>15% discount on products</li>
+                        <li>Exclusive monthly coffee selection</li>
+                        <li>Invitations to special tasting events</li>
+                    </ul>
+
+                    <a href="#subscriptionContact"
+                       class="subscriptionButton"
+                       onclick="selectPlan('Deluxe')">
+                        Choose Deluxe
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Subscription Registration -->
+        <section class="subscriptionContact" id="subscriptionContact">
+
+            <h2>Join the Bean Boutique Club</h2>
+
+            <p>
+                Interested in becoming a member?
+                Complete the form below and let us know which plan you prefer.
+            </p>
+
+
+            <form action="mailto:your-email@example.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <div class="subscriptionForm">
+
+                    <div class="subscriptionFormGroup">
+
+                        <label for="memberFirstName">First Name</label>
+
+                        <input type="text"
+                               id="memberFirstName"
+                               name="First Name"
+                               placeholder="Enter your first name"
+                               required>
+
+                    </div>
+
+
+                    <div class="subscriptionFormGroup">
+
+                        <label for="memberLastName">Last Name</label>
+
+                        <input type="text"
+                               id="memberLastName"
+                               name="Last Name"
+                               placeholder="Enter your last name"
+                               required>
+
+                    </div>
+
+
+                    <div class="subscriptionFormGroup">
+
+                        <label for="memberEmail">Email Address</label>
+
+                        <input type="email"
+                               id="memberEmail"
+                               name="Email Address"
+                               placeholder="example@email.com"
+                               required>
+
+                    </div>
+
+
+                    <div class="subscriptionFormGroup">
+
+                        <label for="membershipPlan">Choose Your Plan</label>
+
+                        <select id="membershipPlan"
+                                name="Membership Plan"
+                                required>
+
+                            <option value="">Select a membership</option>
+
+                            <option value="Basic">Basic - MMK 15,000/month</option>
+
+                            <option value="Premium">Premium - MMK 28,000/month</option>
+
+                            <option value="Deluxe">Deluxe - MMK 45,000/month</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit" class="subscriptionSubmit">
+                        Join Now
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p class="subscriptionNote">
+                Thank you for choosing Bean Boutique.
+                We look forward to sharing more coffee moments with you!
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footerContent">
+
+            <div class="footerBrand">
+
+                <h2>Bean Boutique</h2>
+
+                <p>Discover the joy of coffee, one cup at a time.</p>
+
+            </div>
+
+
+            <div class="footerLinks">
+
+                <h3>Quick Links</h3>
+
+                <a href="Home.html">Home</a>
+                <a href="CoffeeSelection.html">Coffee Selection</a>
+                <a href="BrewingEquipment.html">Brewing Equipment</a>
+                <a href="EventsAndWorkshops.html">Events & Workshops</a>
+                <a href="ShoppingCart.html">Shopping Cart</a>
+                <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Bean Boutique. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Subscription Selection Script -->
+    <script>
+
+        function selectPlan(planName) {
+
+            const planDropdown = document.getElementById("membershipPlan");
+
+            planDropdown.value = planName;
+
+            document.getElementById("subscriptionContact").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>

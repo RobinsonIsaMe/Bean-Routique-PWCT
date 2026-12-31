@@ -1,0 +1,1354 @@
+
+body {
+    background-color: #FFF5DE;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #FFE6A5;
+    padding: 15px 30px;
+  	font-family: "Fredoka", "Comic Sans MS", cursive, sans-serif;
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.header h1 {
+	color: #4A241B;
+	margin: 0;
+	font-size: 50px;
+}
+
+.logo img {
+	width: 80px;
+	height: auto;
+	object-fit: contain;
+}
+
+.hero {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 50px;
+    padding: 50px 7%;
+    min-height: 50vh;
+}
+
+.heroText {
+	flex: 1;
+	max-width: 500px;
+}
+
+.heroText h2 {
+	color: #4A241B;
+	font-size: 40px;
+}
+
+.heroText h3 {
+    color: #B96A32;
+    font-size: 20px;
+}
+
+.heroText p {
+    color: #4A241B;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.heroText a {
+    display: inline-block;
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #B96A32;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.heroText a:hover {
+    background-color: #4A241B;
+}
+
+.heroImage {
+	flex: 1;
+}
+
+.heroImage img {
+	width: 100%;
+	height: auto;
+	border-radius: 15px;
+	object-fit: cover;
+}
+
+.coffeeImages {
+    display: none;
+    padding: 40px 7%;
+}
+
+.coffeeImages h2 {
+    text-align: center;
+    color: #4A241B;
+}
+
+.coffeeContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.coffeeCard {
+    background-color: #FFE6A5;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.coffeeCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+nav ul{
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+	list-style: none;
+	align-items: center;
+
+	padding: 10px 0px;
+	margin: 0px;
+}
+
+nav a {
+	display: block;
+    text-decoration: none;
+    color: #4A241B;
+    font-weight: bold;
+
+    padding: 10px 15px;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #B96A32;
+    color: #FFFFFF;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #4A241B;
+    outline-offset: 3px;
+}
+
+/* Search Section */
+.coffeeSearch {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.coffeeSearch h2 {
+    color: #4A241B;
+    font-size: 30px;
+}
+
+.coffeeSearch p {
+    color: #4A241B;
+}
+
+.coffeeSearch input {
+    width: 60%;
+    max-width: 500px;
+    padding: 14px;
+    border: 2px solid #B96A32;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+.coffeeSearch input:focus {
+    border-color: #4A241B;
+}
+
+/* Coffee Catalogue */
+.coffeeCatalogue {
+    padding: 30px 7%;
+    text-align: center;
+}
+
+.coffeeCatalogue h2 {
+    color: #4A241B;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.productCard {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(74, 36, 27, 0.12);
+    transition: transform 0.3s;
+}
+
+.productCard:hover {
+    transform: translateY(-5px);
+}
+
+.productCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.productCard h3 {
+    color: #4A241B;
+    margin-bottom: 8px;
+}
+
+.productCategory {
+    color: #B96A32;
+    font-weight: bold;
+}
+
+.productPrice {
+    color: #4A241B;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.categoryFilters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.filterButton {
+    background-color: #FFE6A5;
+    color: #4A241B;
+    border: 2px solid #B96A32;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.filterButton:hover,
+.filterButton.active {
+    background-color: #B96A32;
+    color: #FFFFFF;
+}
+
+
+/* Equipment Introduction */
+
+.equipmentIntroduction {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.equipmentIntroduction h2 {
+    color: #4A241B;
+    font-size: 36px;
+}
+
+.equipmentIntroduction p {
+    color: #4A241B;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* Equipment Catalogue */
+
+.equipmentCatalogue {
+    padding: 30px 7%;
+    text-align: center;
+}
+
+.equipmentCatalogue h2 {
+    color: #4A241B;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.equipmentGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+
+/* Equipment Cards */
+
+.equipmentCard {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(74, 36, 27, 0.12);
+    transition: transform 0.3s;
+}
+
+.equipmentCard:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Equipment Images */
+
+.equipmentCard img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+
+/* Equipment Text */
+
+.equipmentCard h3 {
+    color: #4A241B;
+    margin-bottom: 8px;
+}
+
+.equipmentCategory {
+    color: #B96A32;
+    font-weight: bold;
+}
+
+.equipmentCard p {
+    color: #4A241B;
+    line-height: 1.6;
+}
+
+.equipmentCard .usageTip {
+    background-color: #FFF5DE;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.equipmentCard .productPrice {
+    color: #4A241B;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+/* Responsive Equipment Catalogue */
+
+@media (max-width: 600px) {
+
+    .equipmentCatalogue {
+        padding: 20px;
+    }
+
+    .equipmentIntroduction h2 {
+        font-size: 28px;
+    }
+
+    .equipmentCard img {
+        height: 200px;
+    }
+
+}
+
+/* Footer */
+.footer {
+    background-color: #FFE6A5;
+    color: #4A241B;
+    padding: 30px 7% 15px;
+    margin-top: 50px;
+}
+
+.footerContent {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footerBrand h2 {
+    font-family: "Fredoka", cursive;
+}
+
+.footerLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footerLinks a {
+    color: #4A241B;
+    text-decoration: none;
+}
+
+.footerLinks a:hover {
+    color: #B96A32;
+    text-decoration: underline;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #B96A32;
+    padding-top: 15px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+
+    .coffeeSearch input {
+        width: 90%;
+    }
+
+    .coffeeCatalogue {
+        padding: 20px;
+    }
+
+    .footerContent {
+        flex-direction: column;
+    }
+
+}
+
+
+
+/* =================================
+   SHOPPING CART PAGE
+================================= */
+
+.shoppingCartPage {
+    padding: 40px 7%;
+    min-height: 450px;
+    color: #4A241B;
+}
+
+.cartIntroduction {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cartIntroduction h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.cartIntroduction p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* Empty Cart */
+
+.emptyCart {
+    text-align: center;
+    background-color: #fff;
+    padding: 45px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.emptyCart h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.emptyCart p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.continueShoppingButton {
+    display: inline-block;
+    background-color: #B96A32;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.continueShoppingButton:hover {
+    background-color: #4A241B;
+}
+
+
+/* Cart Layout */
+
+.cartLayout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.cartProductSection,
+.cartSummary {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cartProductSection h3,
+.cartSummary h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+
+/* Individual Cart Items */
+
+.cartItem {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee0c8;
+}
+
+.cartItem img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cartItemDetails {
+    flex: 1;
+}
+
+.cartItemDetails h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.cartItemDetails p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+/* Quantity and Remove Buttons */
+
+.cartControls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.cartControls button {
+    border: none;
+    background-color: #FFE6A5;
+    color: #4A241B;
+    padding: 7px 11px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cartControls button:hover {
+    background-color: #B96A32;
+    color: white;
+}
+
+.cartControls span {
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+}
+
+.cartControls .removeButton {
+    background-color: #4A241B;
+    color: white;
+}
+
+.continueShoppingLink {
+    display: inline-block;
+    margin-top: 22px;
+    color: #B96A32;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Order Summary */
+
+.cartSummary {
+    position: sticky;
+    top: 20px;
+}
+
+.summaryRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.totalRow {
+    font-size: 19px;
+}
+
+.checkoutButton {
+    width: 100%;
+    border: none;
+    background-color: #B96A32;
+    color: white;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.checkoutButton:hover {
+    background-color: #4A241B;
+}
+
+.checkoutNote {
+    font-size: 12px;
+    color: #777;
+    text-align: center;
+    line-height: 1.5;
+}
+
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .shoppingCartPage {
+        padding: 25px 5%;
+    }
+
+    .cartIntroduction h2 {
+        font-size: 28px;
+    }
+
+    .cartLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .cartSummary {
+        position: static;
+    }
+
+    .cartItem {
+        flex-wrap: wrap;
+    }
+
+    .cartItem img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .cartControls {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    .cartProductSection,
+    .cartSummary {
+        padding: 16px;
+    }
+
+    .cartItemDetails h3 {
+        font-size: 16px;
+    }
+
+    .cartItem img {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* Add to Cart Buttons */
+
+.addToCartButton {
+    background-color: #B96A32;
+    color: #FFFFFF;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.addToCartButton:hover {
+    background-color: #4A241B;
+}
+
+.addToCartButton:focus-visible {
+    outline: 2px solid #4A241B;
+    outline-offset: 3px;
+}
+
+
+/* EVENTS AND WORKSHOPS PAGE */
+
+.eventsPage {
+    padding: 40px 8%;
+}
+
+/* Introduction */
+
+.eventsIntroduction {
+    text-align: center;
+    max-width: 850px;
+    margin: 20px auto 55px;
+}
+
+.eventsIntroduction h2 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.eventsIntroduction p {
+    color: #654437;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* Events Catalogue */
+
+.eventsCatalogue {
+    margin-bottom: 70px;
+}
+
+.eventsCatalogue > h2 {
+    text-align: center;
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+}
+
+.eventsSubtitle {
+    text-align: center;
+    color: #76523D;
+    margin-bottom: 35px;
+}
+
+
+/* Events Grid */
+
+.eventsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.eventCard {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(74, 36, 27, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.eventCard:hover {
+    transform: translateY(-6px);
+}
+
+.eventCard img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.eventDetails {
+    padding: 22px;
+}
+
+.eventType {
+    display: inline-block;
+    background-color: #FFE6A5;
+    color: #4A241B;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.eventDetails h3 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 23px;
+    margin: 15px 0 10px;
+}
+
+.eventDetails > p {
+    color: #654437;
+    line-height: 1.6;
+    min-height: 75px;
+}
+
+.eventInformation {
+    background-color: #FFF5DE;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin: 18px 0;
+}
+
+.eventInformation p {
+    color: #4A241B;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+/* Register Buttons */
+
+.registerButton {
+    background-color: #4A241B;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.registerButton:hover {
+    background-color: #B96A32;
+}
+
+
+/* Registration Section */
+
+.eventRegistration {
+    background-color: #FFE6A5;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.eventRegistration h2 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    text-align: center;
+    font-size: 30px;
+}
+
+.eventRegistration > p {
+    color: #654437;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+/* Registration Form */
+
+.registrationForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formGroup label {
+    color: #4A241B;
+    font-weight: bold;
+}
+
+.formGroup input,
+.formGroup select {
+    padding: 12px;
+    border: 1px solid #B96A32;
+    border-radius: 7px;
+    background-color: #FFFFFF;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+    outline: 2px solid #B96A32;
+}
+
+
+/* Submit Button */
+
+.submitRegistration {
+    grid-column: 1 / -1;
+    background-color: #4A241B;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submitRegistration:hover {
+    background-color: #B96A32;
+}
+
+.registrationNote {
+    margin-top: 25px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .eventsPage {
+        padding: 30px 5%;
+    }
+
+    .eventsIntroduction h2 {
+        font-size: 29px;
+    }
+
+    .eventsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .eventCard img {
+        height: 220px;
+    }
+
+    .eventRegistration {
+        padding: 25px 18px;
+    }
+
+    .registrationForm {
+        grid-template-columns: 1fr;
+    }
+
+    .submitRegistration {
+        grid-column: auto;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .eventsIntroduction h2 {
+        font-size: 25px;
+    }
+
+    .eventsCatalogue > h2 {
+        font-size: 25px;
+    }
+
+    .eventDetails h3 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* OFFERS AND SUBSCRIPTIONS PAGE */
+
+.offersPage {
+    padding: 40px 8%;
+}
+
+/* Introduction */
+
+.offersIntroduction {
+    text-align: center;
+    max-width: 850px;
+    margin: 20px auto 55px;
+}
+
+.offersIntroduction h2 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.offersIntroduction p {
+    color: #654437;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* Section Headings */
+
+.promotionalOffers,
+.subscriptionSection {
+    margin-bottom: 75px;
+}
+
+.promotionalOffers > h2,
+.subscriptionSection > h2 {
+    text-align: center;
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+}
+
+.offersSubtitle {
+    text-align: center;
+    color: #76523D;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+
+/* Promotional Offers */
+
+.offersGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.offerCard {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(74, 36, 27, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.offerCard:hover {
+    transform: translateY(-6px);
+}
+
+.offerCard img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.offerDetails {
+    padding: 22px;
+}
+
+.offerLabel {
+    display: inline-block;
+    background-color: #FFE6A5;
+    color: #4A241B;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.offerDetails h3 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.offerDetails p {
+    color: #654437;
+    line-height: 1.6;
+}
+
+.offerDetails .offerHighlight {
+    color: #B96A32;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.offerButton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #4A241B;
+    color: #FFFFFF;
+    padding: 11px 18px;
+    border-radius: 7px;
+    transition: background-color 0.3s ease;
+}
+
+.offerButton:hover {
+    background-color: #B96A32;
+}
+
+
+/* Subscription Plans */
+
+.subscriptionGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.subscriptionCard {
+    position: relative;
+    background-color: #FFFFFF;
+    border: 1px solid #E5D3B5;
+    border-radius: 15px;
+    padding: 28px 22px;
+    box-shadow: 0 4px 12px rgba(74, 36, 27, 0.10);
+    display: flex;
+    flex-direction: column;
+}
+
+.featuredPlan {
+    border: 2px solid #B96A32;
+    transform: translateY(-8px);
+}
+
+.popularLabel {
+    background-color: #B96A32;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 7px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.subscriptionHeader {
+    text-align: center;
+}
+
+.subscriptionHeader h3 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 26px;
+    margin: 5px 0;
+}
+
+.subscriptionHeader p {
+    color: #76523D;
+    font-size: 14px;
+}
+
+.subscriptionPrice {
+    text-align: center;
+    margin: 22px 0;
+    color: #4A241B;
+}
+
+.subscriptionPrice h2 {
+    display: inline;
+    font-size: 23px;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.subscriptionPrice span {
+    font-size: 13px;
+    color: #76523D;
+}
+
+.subscriptionCard ul {
+    padding-left: 22px;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.subscriptionCard li {
+    color: #654437;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.subscriptionButton {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #4A241B;
+    color: #FFFFFF;
+    padding: 13px;
+    border-radius: 7px;
+    transition: background-color 0.3s ease;
+}
+
+.subscriptionButton:hover {
+    background-color: #B96A32;
+}
+
+
+/* Subscription Registration */
+
+.subscriptionContact {
+    background-color: #FFE6A5;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.subscriptionContact h2 {
+    color: #4A241B;
+    font-family: 'Fredoka', sans-serif;
+    text-align: center;
+    font-size: 30px;
+}
+
+.subscriptionContact > p {
+    color: #654437;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+/* Subscription Form */
+
+.subscriptionForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.subscriptionFormGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.subscriptionFormGroup label {
+    color: #4A241B;
+    font-weight: bold;
+}
+
+.subscriptionFormGroup input,
+.subscriptionFormGroup select {
+    padding: 12px;
+    border: 1px solid #B96A32;
+    border-radius: 7px;
+    background-color: #FFFFFF;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.subscriptionFormGroup input:focus,
+.subscriptionFormGroup select:focus {
+    outline: 2px solid #B96A32;
+}
+
+
+/* Submit Button */
+
+.subscriptionSubmit {
+    grid-column: 1 / -1;
+    background-color: #4A241B;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscriptionSubmit:hover {
+    background-color: #B96A32;
+}
+
+.subscriptionContact .subscriptionNote {
+    margin-top: 25px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .offersGrid,
+    .subscriptionGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featuredPlan {
+        transform: none;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .offersPage {
+        padding: 30px 5%;
+    }
+
+    .offersIntroduction h2 {
+        font-size: 29px;
+    }
+
+    .offersGrid,
+    .subscriptionGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .offerCard img {
+        height: 220px;
+    }
+
+    .subscriptionContact {
+        padding: 25px 18px;
+    }
+
+    .subscriptionForm {
+        grid-template-columns: 1fr;
+    }
+
+    .subscriptionSubmit {
+        grid-column: auto;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .offersIntroduction h2 {
+        font-size: 25px;
+    }
+
+    .promotionalOffers > h2,
+    .subscriptionSection > h2 {
+        font-size: 25px;
+    }
+
+    .subscriptionHeader h3 {
+        font-size: 23px;
+    }
+
+}
