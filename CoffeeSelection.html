@@ -15,7 +15,9 @@
           rel="stylesheet">
 
     <!-- Lightbox2 CSS -->
-    <link rel="stylesheet" href="Plugins/Lightbox2/dist/css/lightbox.css">
+
+    <link rel="stylesheet"
+          href="Plugins/Lightbox2/dist/css/lightbox.css">
 
     <!-- jQuery -->
 
@@ -25,7 +27,8 @@
 
     <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
 
-    <!-- Lightbox2 -->
+    <!-- Lightbox2 Plugin -->
+
     <script src="Plugins/Lightbox2/dist/js/lightbox.min.js"></script>
 
     <!-- Shopping Cart -->
@@ -50,7 +53,8 @@
 
             <div class="logo">
 
-                <img src="Images/BeanBoutiqueLogo.png" alt="Bean Boutique Logo">
+                <img src="Images/BeanBoutiqueLogo.png"
+                     alt="Bean Boutique Logo">
 
             </div>
 
@@ -121,8 +125,14 @@
                 <div class="productCard beans"
                      data-name="Arabica Coffee Beans">
 
-                    <img src="Images/Arabica Coffee Beans.jpg"
-                         alt="Arabica coffee beans">
+                    <a href="Images/Arabica Coffee Beans.jpg"
+                       data-lightbox="coffee-gallery"
+                       data-title="Arabica Coffee Beans - Rich aroma with a smooth and balanced flavour.">
+
+                        <img src="Images/Arabica Coffee Beans.jpg"
+                             alt="Arabica coffee beans">
+
+                    </a>
 
                     <h3>Arabica Coffee Beans</h3>
 
@@ -149,8 +159,14 @@
                 <div class="productCard beans"
                      data-name="Espresso Blend">
 
-                    <img src="Images/Espresso Card.jpg"
-                         alt="Fresh espresso coffee">
+                    <a href="Images/Espresso Card.jpg"
+                       data-lightbox="coffee-gallery"
+                       data-title="Espresso Blend - A bold blend for a strong and flavourful coffee.">
+
+                        <img src="Images/Espresso Card.jpg"
+                             alt="Fresh espresso coffee">
+
+                    </a>
 
                     <h3>Espresso Blend</h3>
 
@@ -177,8 +193,14 @@
                 <div class="productCard drinks"
                      data-name="Classic Latte">
 
-                    <img src="Images/Latte Coffee.jpg"
-                         alt="Classic latte with milk foam">
+                    <a href="Images/Latte Coffee.jpg"
+                       data-lightbox="coffee-gallery"
+                       data-title="Classic Latte - Smooth espresso combined with creamy steamed milk.">
+
+                        <img src="Images/Latte Coffee.jpg"
+                             alt="Classic latte with milk foam">
+
+                    </a>
 
                     <h3>Classic Latte</h3>
 
@@ -205,8 +227,14 @@
                 <div class="productCard drinks"
                      data-name="Cappuccino">
 
-                    <img src="Images/Cappuccino Card.jpg"
-                         alt="Cappuccino topped with milk foam">
+                    <a href="Images/Cappuccino Card.jpg"
+                       data-lightbox="coffee-gallery"
+                       data-title="Cappuccino - A classic coffee with espresso, steamed milk and foam.">
+
+                        <img src="Images/Cappuccino Card.jpg"
+                             alt="Cappuccino topped with milk foam">
+
+                    </a>
 
                     <h3>Cappuccino</h3>
 
@@ -336,6 +364,22 @@
                 $(this).addClass("active");
 
                 filterProducts();
+
+            });
+
+            // Lightbox2 Settings
+
+            lightbox.option({
+
+                'resizeDuration': 300,
+
+                'wrapAround': true,
+
+                'fadeDuration': 300,
+
+                'imageFadeDuration': 300,
+
+                'showImageNumberLabel': true
 
             });
 
