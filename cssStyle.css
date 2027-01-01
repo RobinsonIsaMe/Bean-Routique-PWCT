@@ -191,12 +191,14 @@ nav a:focus-visible {
 }
 
 .productGrid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
+    position: relative;
 }
 
 .productCard {
+    width: 31%;
+    margin: 1%;
+    box-sizing: border-box;
+
     background-color: #FFFFFF;
     border-radius: 15px;
     padding: 18px;
@@ -1349,6 +1351,75 @@ nav a:focus-visible {
 
     .subscriptionHeader h3 {
         font-size: 23px;
+    }
+
+}
+
+/* Responsive Coffee Selection Page */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .productCard {
+        width: 48%;
+    }
+
+    .coffeeCatalogue {
+        padding: 25px 5%;
+    }
+
+    .coffeeCatalogue h2 {
+        font-size: 28px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    header {
+        padding: 12px 18px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .logo img {
+        width: 60px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .productCard {
+        width: 98%;
+        margin: 1% 1% 15px;
+    }
+
+    .productCard img {
+        height: 190px;
+    }
+
+    .coffeeSearch {
+        padding: 25px 10px;
+    }
+
+    .coffeeSearch h2 {
+        font-size: 25px;
+    }
+
+    .coffeeSearch input {
+        width: 95%;
+        box-sizing: border-box;
     }
 
 }
