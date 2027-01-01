@@ -1,9 +1,8 @@
 
 <!DOCTYPE html>
-
 <html>
-<head>
 
+<head>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,9 +14,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
           rel="stylesheet">
 
+    <!-- jQuery -->
+
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
-	<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <!-- Isotope Plugin -->
+
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+    <!-- Shopping Cart -->
 
     <script src="shoppingCart.js" defer></script>
 
@@ -32,25 +37,25 @@
     <!-- Header -->
 
     <header>
-   
+
         <div class="header">
-        
+
             <h1>Bean Boutique</h1>
 
             <div class="logo">
-            
+
                 <img src="Images/BeanBoutiqueLogo.png" alt="Bean Boutique Logo">
 
             </div>
 
         </div>
-   
+
         <!-- The Navigation Bar -->
 
         <nav>
-        
+
             <ul>
-                
+
                 <li><a href="Home.html">Home</a></li>
                 <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
                 <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
@@ -68,43 +73,58 @@
 
         <section class="coffeeCatalogue">
 
+            <!-- Coffee Search and Category Filters -->
+
             <section class="coffeeSearch">
 
-            	<div class="categoryFilters">
+                <div class="categoryFilters">
 
-    				<button class="filterButton active" data-filter="all">All</button>
+                    <button class="filterButton active" data-filter="*">
+                        All
+                    </button>
 
-    				<button class="filterButton" data-filter="beans">Coffee Beans</button>
+                    <button class="filterButton" data-filter=".beans">
+                        Coffee Beans
+                    </button>
 
-    				<button class="filterButton" data-filter="drinks">Prepared Drinks</button>
+                    <button class="filterButton" data-filter=".drinks">
+                        Prepared Drinks
+                    </button>
 
-				</div>
+                </div>
 
-    	        <h2>Find Your Favourite Coffee</h2>
+                <h2>Find Your Favourite Coffee</h2>
+
                 <p>Search our collection by coffee name.</p>
 
-    			<input type="search"
-        			id="coffeeSearch"
-       				placeholder="Search for coffee..."
-        			aria-label="Search coffee products">
-			</section>
+                <input type="search"
+                       id="coffeeSearch"
+                       placeholder="Search for coffee..."
+                       aria-label="Search coffee products">
+
+            </section>
+
+            <!-- Product Catalogue -->
 
             <h2>Our Coffee Collection</h2>
 
-        	<div class="productGrid">
+            <div class="productGrid">
 
                 <!-- Arabica Coffee Beans -->
 
-               	<div class="productCard" 
-                    data-name="Arabica Coffee Beans" 
-                    data-category="beans">
-            		
-            		<img src="Images/Arabica Coffee Beans.jpg" alt="Arabica coffee beans">
+                <div class="productCard beans"
+                     data-name="Arabica Coffee Beans">
 
-                	<h3>Arabica Coffee Beans</h3>
-                	<p class="productCategory">Coffee Beans</p>
-                	<p>Rich aroma with a smooth and balanced flavour.</p>
-                	<p class="productPrice">MMK 00,000</p>
+                    <img src="Images/Arabica Coffee Beans.jpg"
+                         alt="Arabica coffee beans">
+
+                    <h3>Arabica Coffee Beans</h3>
+
+                    <p class="productCategory">Coffee Beans</p>
+
+                    <p>Rich aroma with a smooth and balanced flavour.</p>
+
+                    <p class="productPrice">MMK 00,000</p>
 
                     <button class="addToCartButton"
                             data-id="arabica-beans"
@@ -112,22 +132,26 @@
                             data-price="25000"
                             data-image="Images/Arabica Coffee Beans.jpg">
 
-                            Add to Cart
+                        Add to Cart
+
                     </button>
-        		
+
                 </div>
 
                 <!-- Espresso Blend -->
 
-                <div class="productCard" 
-                    data-name="Espresso Blend"
-                    data-category="beans">
-                    
-                    <img src="Images/Espresso Card.jpg" alt="Fresh espresso coffee">
+                <div class="productCard beans"
+                     data-name="Espresso Blend">
+
+                    <img src="Images/Espresso Card.jpg"
+                         alt="Fresh espresso coffee">
 
                     <h3>Espresso Blend</h3>
+
                     <p class="productCategory">Coffee Beans</p>
+
                     <p>A bold blend for a strong and flavourful coffee.</p>
+
                     <p class="productPrice">MMK 00,000</p>
 
                     <button class="addToCartButton"
@@ -135,23 +159,27 @@
                             data-name="Espresso Blend"
                             data-price="28000"
                             data-image="Images/Espresso Card.jpg">
-                                
-                            Add to Cart
+
+                        Add to Cart
+
                     </button>
 
                 </div>
 
                 <!-- Classic Latte -->
 
-                <div class="productCard" 
-                    data-name="Classic Latte" 
-                    data-category="drinks">
-                    
-                    <img src="Images/Latte Coffee.jpg" alt="Classic latte with milk foam">
+                <div class="productCard drinks"
+                     data-name="Classic Latte">
+
+                    <img src="Images/Latte Coffee.jpg"
+                         alt="Classic latte with milk foam">
 
                     <h3>Classic Latte</h3>
+
                     <p class="productCategory">Prepared Drinks</p>
+
                     <p>Smooth espresso combined with creamy steamed milk.</p>
+
                     <p class="productPrice">MMK 00,000</p>
 
                     <button class="addToCartButton"
@@ -159,22 +187,27 @@
                             data-name="Classic Latte"
                             data-price="8000"
                             data-image="Images/Latte Coffee.jpg">
-            
-                            Add to Cart
+
+                        Add to Cart
+
                     </button>
 
                 </div>
 
-                <!-- Cappccino -->
+                <!-- Cappuccino -->
 
-                <div class="productCard" 
-                    data-name="Cappuccino" 
-                    data-category="drinks">
-                    <img src="Images/Cappuccino Card.jpg" alt="Cappuccino topped with milk foam">
+                <div class="productCard drinks"
+                     data-name="Cappuccino">
+
+                    <img src="Images/Cappuccino Card.jpg"
+                         alt="Cappuccino topped with milk foam">
 
                     <h3>Cappuccino</h3>
+
                     <p class="productCategory">Prepared Drinks</p>
+
                     <p>A classic coffee with espresso, steamed milk and foam.</p>
+
                     <p class="productPrice">MMK 00,000</p>
 
                     <button class="addToCartButton"
@@ -182,14 +215,14 @@
                             data-name="Cappuccino"
                             data-price="9000"
                             data-image="Images/Cappuccino Card.jpg">
-                                
-                            Add to Cart
+
+                        Add to Cart
+
                     </button>
 
                 </div>
 
             </div>
-
 
         </section>
 
@@ -202,18 +235,24 @@
         <div class="footerContent">
 
             <div class="footerBrand">
+
                 <h2>Bean Boutique</h2>
+
                 <p>Discover the joy of coffee, one cup at a time.</p>
+
             </div>
 
             <div class="footerLinks">
+
                 <h3>Quick Links</h3>
+
                 <a href="Home.html">Home</a>
                 <a href="CoffeeSelection.html">Coffee Selection</a>
                 <a href="BrewingEquipment.html">Brewing Equipment</a>
                 <a href="EventsAndWorkshops.html">Events & Workshops</a>
                 <a href="ShoppingCart.html">Shopping Cart</a>
                 <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
+
             </div>
 
         </div>
@@ -224,54 +263,80 @@
 
     </footer>
 
+    <!-- Isotope Filtering and Search -->
+
     <script>
 
-    $(document).ready(function() {
+        $(document).ready(function() {
 
-        let selectedCategory = "all";
+            // Store the selected category
 
-        function filterProducts() {
+            let selectedCategory = "*";
 
-            let searchText = $("#coffeeSearch").val().toLowerCase();
+            // Initialise Isotope
 
-            $(".productCard").each(function() {
+            let $productGrid = $(".productGrid").isotope({
 
-                let productName = $(this).data("name").toLowerCase();
-                let productCategory = $(this).data("category");
+                itemSelector: ".productCard",
 
-                let matchesSearch = productName.includes(searchText);
+                layoutMode: "fitRows",
 
-                let matchesCategory =
-                    selectedCategory === "all" ||
-                    productCategory === selectedCategory;
-
-                if (matchesSearch && matchesCategory) {
-                    $(this).stop(true, true).fadeIn(200);
-                } else {
-                    $(this).stop(true, true).fadeOut(200);
-                }
+                transitionDuration: "0.4s"
 
             });
 
-        }
+            // Filter products by category and search text
 
-        $("#coffeeSearch").on("input", function() {
-            filterProducts();
+            function filterProducts() {
+
+                let searchText = $("#coffeeSearch").val().toLowerCase();
+
+                $productGrid.isotope({
+
+                    filter: function() {
+
+                        let productName = $(this).data("name").toLowerCase();
+
+                        let matchesSearch = productName.includes(searchText);
+
+                        let matchesCategory =
+                            selectedCategory === "*" ||
+                            $(this).is(selectedCategory);
+
+                        return matchesSearch && matchesCategory;
+
+                    }
+
+                });
+
+            }
+
+            // Search products by name
+
+            $("#coffeeSearch").on("input", function() {
+
+                filterProducts();
+
+            });
+
+            // Filter products by category
+
+            $(".filterButton").on("click", function() {
+
+                selectedCategory = $(this).data("filter");
+
+                $(".filterButton").removeClass("active");
+
+                $(this).addClass("active");
+
+                filterProducts();
+
+            });
+
         });
-
-        $(".filterButton").on("click", function() {
-
-            selectedCategory = $(this).data("filter");
-
-            $(".filterButton").removeClass("active");
-            $(this).addClass("active");
-
-            filterProducts();
-
-        });
-
-    });
 
     </script>
+
 </body>
+
 </html>
