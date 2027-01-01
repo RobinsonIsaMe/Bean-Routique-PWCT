@@ -355,53 +355,54 @@
 
             // Animated search placeholder
 
-let searchExamples = [
-    "Search for Arabica Coffee Beans...",
-    "Search for Espresso Blend...",
-    "Search for Classic Latte...",
-    "Search for Cappuccino..."
-];
+            let searchExamples = [
+                "Search for Arabica Coffee Beans...",
+                "Search for Espresso Blend...",
+                "Search for Classic Latte...",
+                "Search for Cappuccino..."
+            ];
 
-let exampleIndex = 0;
-let characterIndex = 0;
-let deletingText = false;
+            let exampleIndex = 0;
+            let characterIndex = 0;
+            let deletingText = false;
 
-function animateSearchPlaceholder() {
+            function animateSearchPlaceholder() {
 
-    let searchBox = $("#coffeeSearch");
+                let searchBox = $("#coffeeSearch");
 
-    // Pause animation while the visitor is using the search box
-    if (searchBox.is(":focus") || searchBox.val().length > 0) {
-        setTimeout(animateSearchPlaceholder, 500);
-        return;
-    }
+                // Pause while the visitor is using the search box
+                if (searchBox.is(":focus") || searchBox.val().length > 0) {
+                    setTimeout(animateSearchPlaceholder, 500);
+                    return;
+                }
 
-    let currentText = searchExamples[exampleIndex];
+                let currentText = searchExamples[exampleIndex];
 
-    if (deletingText) {
-        characterIndex--;
-    } else {
-        characterIndex++;
-    }
+                if (deletingText) {
+                    characterIndex--;
+                } else {
+                    characterIndex++;
+                }
 
-    searchBox.attr("placeholder", currentText.substring(0, characterIndex));
+                searchBox.attr("placeholder", currentText.substring(0, characterIndex));
 
-    let animationSpeed = deletingText ? 35 : 70;
+                let animationSpeed = deletingText ? 35 : 70;
 
-    if (!deletingText && characterIndex === currentText.length) {
-        deletingText = true;
-        animationSpeed = 1200;
-    } else if (deletingText && characterIndex === 0) {
-        deletingText = false;
-        exampleIndex = (exampleIndex + 1) % searchExamples.length;
-        animationSpeed = 400;
-    }
+                if (!deletingText && characterIndex === currentText.length) {
+                    deletingText = true;
+                    animationSpeed = 1200;
+                } else if (deletingText && characterIndex === 0) {
+                    deletingText = false;
+                    exampleIndex = (exampleIndex + 1) % searchExamples.length;
+                    animationSpeed = 400;
+                }
 
-    setTimeout(animateSearchPlaceholder, animationSpeed);
-}
+                setTimeout(animateSearchPlaceholder, animationSpeed);
 
-// Start the placeholder animation
-animateSearchPlaceholder();
+            }
+
+            // Start the placeholder animation
+            animateSearchPlaceholder();
 
             // Filter products by category
 
