@@ -1,5 +1,5 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -84,56 +84,61 @@
     </section>
 
 
-    <!-- Coffee Slideshow Section -->
+    <!-- Coffee Slideshow -->
     <section class="coffeeImages" id="coffeeImages">
 
         <h2>Discover Our Coffee</h2>
 
-        <!-- Swiper Container -->
         <div class="swiper homeSwiper">
 
-            <!-- Slides Wrapper -->
             <div class="swiper-wrapper">
 
-                <!-- Slide 1 -->
+                <!-- Coffee 1 -->
                 <div class="swiper-slide">
 
                     <div class="coffeeCard">
+
                         <img src="Images/Black Coffee.jpg"
                              alt="Freshly brewed black coffee">
 
                         <p>Black Coffee</p>
+
                     </div>
 
                 </div>
 
 
-                <!-- Slide 2 -->
+                <!-- Coffee 2 -->
                 <div class="swiper-slide">
 
                     <div class="coffeeCard">
+
                         <img src="Images/Latte Coffee Card.jpg"
                              alt="Creamy latte coffee">
 
                         <p>Latte Coffee</p>
+
                     </div>
 
                 </div>
 
 
-                <!-- Slide 3 -->
+                <!-- Coffee 3 -->
                 <div class="swiper-slide">
 
                     <div class="coffeeCard">
+
                         <img src="Images/Espresso Card.jpg"
                              alt="Fresh espresso coffee">
 
                         <p>Espresso</p>
+
                     </div>
 
                 </div>
 
             </div>
+
 
             <!-- Navigation Arrows -->
             <div class="swiper-button-prev"></div>
@@ -153,9 +158,15 @@
         <div class="footerContent">
 
             <div class="footerBrand">
+
                 <h2>Bean Boutique</h2>
-                <p>Discover the joy of coffee, one cup at a time.</p>
+
+                <p>
+                    Discover the joy of coffee, one cup at a time.
+                </p>
+
             </div>
+
 
             <div class="footerLinks">
 
@@ -171,6 +182,7 @@
             </div>
 
         </div>
+
 
         <p class="copyright">
             &copy; 2026 Bean Boutique. All rights reserved.
@@ -188,61 +200,53 @@
 
         $(document).ready(function () {
 
-            // Explore Coffee Button
-            $("#exploreCoffee").click(function () {
-
-                $("#coffeeImages").slideToggle(500);
-
-            });
-
-
             // Initialise Swiper
             const coffeeSwiper = new Swiper(".homeSwiper", {
 
-                // One slide at a time
                 slidesPerView: 1,
-
-                // Space between slides
                 spaceBetween: 25,
 
-                // Smooth sliding animation
                 speed: 700,
 
-                // Continuous looping
                 loop: true,
 
-                // Automatic slideshow
                 autoplay: {
                     delay: 3000,
                     disableOnInteraction: false
                 },
 
-                // Navigation arrows
                 navigation: {
                     nextEl: ".swiper-button-next",
                     prevEl: ".swiper-button-prev"
                 },
 
-                // Pagination dots
                 pagination: {
                     el: ".swiper-pagination",
                     clickable: true
                 },
 
-                // Responsive settings
                 breakpoints: {
-
-                    // Tablet
                     600: {
                         slidesPerView: 2
                     },
 
-                    // Desktop
                     900: {
                         slidesPerView: 2
                     }
-
                 }
+
+            });
+
+
+            // Explore Coffee Button
+            $("#exploreCoffee").click(function () {
+
+                $("#coffeeImages").slideToggle(500, function () {
+
+                    // Update Swiper after the section becomes visible
+                    coffeeSwiper.update();
+
+                });
 
             });
 
