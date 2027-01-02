@@ -1,135 +1,254 @@
+
 <!doctype html>
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- Swiper CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
-
-    <link rel="stylesheet" href="cssStyle.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Bean Boutique</title>
-  </head>
-  <body>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="cssStyle.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
     <header>
-      <div class="header">
-        <h1>Bean Boutique</h1>
+        <div class="header">
+            <h1>Bean Boutique</h1>
 
-        <div class="logo">
-          <img src="Images/BeanBoutiqueLogo.png" alt="Bean Boutique Logo" />
+            <div class="logo">
+                <img src="Images/BeanBoutiqueLogo.png"
+                     alt="Bean Boutique Logo">
+            </div>
         </div>
-      </div>
 
-      <nav>
-        <ul>
-          <li><a href="Home.html">Home</a></li>
-          <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
-          <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
-          <li><a href="EventsAndWorkshops.html">Events & Workshops</a></li>
-          <li><a href="ShoppingCart.html">Shopping Cart</a></li>
-          <li>
-            <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
-          </li>
-        </ul>
-      </nav>
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="CoffeeSelection.html">Coffee Selection</a></li>
+                <li><a href="BrewingEquipment.html">Brewing Equipment</a></li>
+                <li><a href="EventsAndWorkshops.html">Events & Workshops</a></li>
+                <li><a href="ShoppingCart.html">Shopping Cart</a></li>
+                <li><a href="OffersAndSubscriptions.html">Offers & Subscriptions</a></li>
+            </ul>
+        </nav>
     </header>
 
+
+    <!-- Hero Section -->
     <section class="hero">
-      <div class="heroText">
-        <h2>Discover the Joy of Coffee</h2>
 
-        <h3>
-          One does not simply walk into a cafe without ordering an espresso.
-        </h3>
+        <div class="heroText">
 
-        <p>
-          Explore our carefully selected coffee beans (with Lens!!), discover
-          your favourite flavours and make every visit special!
-        </p>
+            <h2>Discover the Joy of Coffee</h2>
 
-        <p>
-          From rich espresso to smooth, creamy latte, down to coffee blacker
-          than a moonless night.
-        </p>
+            <h3>
+                One does not simply walk into a cafe without ordering an espresso.
+            </h3>
 
-        <button id="exploreCoffee">Explore Our Coffee</button>
-      </div>
+            <p>
+                Explore our carefully selected coffee beans (with Lens!!),
+                discover your favourite flavours and make every visit special!
+            </p>
 
-      <div class="heroImage">
-        <img
-          src="Images/Latte Coffee.jpg"
-          alt="Freshly prepared latte coffee"
-        />
-      </div>
+            <p>
+                From rich espresso to smooth, creamy latte,
+                down to coffee blacker than a moonless night.
+            </p>
+
+            <button id="exploreCoffee">
+                Explore Our Coffee
+            </button>
+
+        </div>
+
+        <div class="heroImage">
+            <img src="Images/Latte Coffee.jpg"
+                 alt="Freshly prepared latte coffee">
+        </div>
+
     </section>
 
+
+    <!-- Coffee Slideshow Section -->
     <section class="coffeeImages" id="coffeeImages">
-      <h2>Discover Our Coffee</h2>
 
-      <div class="coffeeContainer">
-        <div class="coffeeCard">
-          <img src="Images/Black Coffee.jpg" alt="Black Coffee Card" />
-          <p>Black Coffee</p>
+        <h2>Discover Our Coffee</h2>
+
+        <!-- Swiper Container -->
+        <div class="swiper homeSwiper">
+
+            <!-- Slides Wrapper -->
+            <div class="swiper-wrapper">
+
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+
+                    <div class="coffeeCard">
+                        <img src="Images/Black Coffee.jpg"
+                             alt="Freshly brewed black coffee">
+
+                        <p>Black Coffee</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+
+                    <div class="coffeeCard">
+                        <img src="Images/Latte Coffee Card.jpg"
+                             alt="Creamy latte coffee">
+
+                        <p>Latte Coffee</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+
+                    <div class="coffeeCard">
+                        <img src="Images/Espresso Card.jpg"
+                             alt="Fresh espresso coffee">
+
+                        <p>Espresso</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Navigation Arrows -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <!-- Pagination Dots -->
+            <div class="swiper-pagination"></div>
+
         </div>
 
-        <div class="coffeeCard">
-          <img src="Images/Latte Coffee Card.jpg" alt="Latte Coffee Card" />
-          <p>Latte Coffee</p>
-        </div>
-
-        <div class="coffeeCard">
-          <img src="Images/Espresso Card.jpg" alt="Espresso Card" />
-          <p>Espresso</p>
-        </div>
-      </div>
     </section>
 
+
+    <!-- Footer -->
     <footer class="footer">
-      <div class="footerContent">
-        <div class="footerBrand">
-          <h2>Bean Boutique</h2>
-          <p>Discover the joy of coffee, one cup at a time.</p>
+
+        <div class="footerContent">
+
+            <div class="footerBrand">
+                <h2>Bean Boutique</h2>
+                <p>Discover the joy of coffee, one cup at a time.</p>
+            </div>
+
+            <div class="footerLinks">
+
+                <h3>Quick Links</h3>
+
+                <a href="Home.html">Home</a>
+                <a href="CoffeeSelection.html">Coffee Selection</a>
+                <a href="BrewingEquipment.html">Brewing Equipment</a>
+                <a href="EventsAndWorkshops.html">Events & Workshops</a>
+                <a href="ShoppingCart.html">Shopping Cart</a>
+                <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
+
+            </div>
+
         </div>
 
-        <div class="footerLinks">
-          <h3>Quick Links</h3>
-          <a href="Home.html">Home</a>
-          <a href="CoffeeSelection.html">Coffee Selection</a>
-          <a href="BrewingEquipment.html">Brewing Equipment</a>
-          <a href="EventsAndWorkshops.html">Events & Workshops</a>
-          <a href="ShoppingCart.html">Shopping Cart</a>
-          <a href="OffersAndSubscriptions.html">Offers & Subscriptions</a>
-        </div>
-      </div>
+        <p class="copyright">
+            &copy; 2026 Bean Boutique. All rights reserved.
+        </p>
 
-      <p class="copyright">&copy; 2026 Bean Boutique. All rights reserved.</p>
     </footer>
 
+
+    <!-- Swiper JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+    <!-- Page JavaScript -->
     <script>
-      $(document).ready(function () {
-        $("#exploreCoffee").click(function () {
-          $("#coffeeImages").slideToggle(500);
+
+        $(document).ready(function () {
+
+            // Explore Coffee Button
+            $("#exploreCoffee").click(function () {
+
+                $("#coffeeImages").slideToggle(500);
+
+            });
+
+
+            // Initialise Swiper
+            const coffeeSwiper = new Swiper(".homeSwiper", {
+
+                // One slide at a time
+                slidesPerView: 1,
+
+                // Space between slides
+                spaceBetween: 25,
+
+                // Smooth sliding animation
+                speed: 700,
+
+                // Continuous looping
+                loop: true,
+
+                // Automatic slideshow
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false
+                },
+
+                // Navigation arrows
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev"
+                },
+
+                // Pagination dots
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true
+                },
+
+                // Responsive settings
+                breakpoints: {
+
+                    // Tablet
+                    600: {
+                        slidesPerView: 2
+                    },
+
+                    // Desktop
+                    900: {
+                        slidesPerView: 2
+                    }
+
+                }
+
+            });
+
         });
-      });
+
     </script>
 
-      <!-- Start of Text (www.text.com) code -->
-<script>
-    window.__lc = window.__lc || {};
-    window.__lc.organizationId = "e1202d6d-7310-44f8-b0b0-86280f243b4d";
-    window.__lc.integration_name = "manual_onboarding";
-    window.__lc.product_name = "text";
-    ;(function(n,t,c){function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}var e={_q:[],_h:null,_v:"2.0",on:function(){i(["on",c.call(arguments)])},once:function(){i(["once",c.call(arguments)])},off:function(){i(["off",c.call(arguments)])},get:function(){if(!e._h)throw new Error("[LiveChatWidget] You can't use getters before load.");return i(["get",c.call(arguments)])},call:function(){i(["call",c.call(arguments)])},init:function(){var n=t.createElement("script");n.async=!0,n.type="text/javascript",n.src="https://cdn.livechatinc.com/tracking.js",t.head.appendChild(n)}};!n.__lc.asyncInit&&e.init(),n.LiveChatWidget=n.LiveChatWidget||e}(window,document,[].slice))
-</script>
-<noscript><a href="https://www.text.com/chat-with-ai-agent/e1202d6d-7310-44f8-b0b0-86280f243b4d/" rel="nofollow">Chat with AI Agent</a>, powered by <a href="https://www.text.com/" rel="noopener nofollow" target="_blank">Text</a></noscript>
-<!-- End of Text code -->
-      
-  </body>
+</body>
 </html>
