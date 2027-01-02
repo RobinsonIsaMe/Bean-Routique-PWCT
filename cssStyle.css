@@ -1554,6 +1554,7 @@ nav a:focus-visible {
 }
 
 
+
 /* =====================================
    FIRST-TIME VISITOR DISCOUNT POPUP
 ===================================== */
@@ -1566,7 +1567,7 @@ nav a:focus-visible {
     left: 0;
 
     width: 100%;
-    height: 100%;
+    height: 100vh;
 
     background-color: rgba(0, 0, 0, 0.65);
 
@@ -1594,6 +1595,8 @@ nav a:focus-visible {
     text-align: center;
 
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+    box-sizing: border-box;
 
     animation: discountAppear 0.5s ease;
 }
@@ -1665,9 +1668,7 @@ nav a:focus-visible {
 
 .discountOffer p {
     color: #4A241B;
-
     font-weight: bold;
-
     margin: 0;
 }
 
@@ -1689,35 +1690,28 @@ nav a:focus-visible {
 
 .discountBox input {
     width: 100%;
-
     padding: 12px;
 
     border: 1px solid #B96A32;
-
     border-radius: 8px;
 
     box-sizing: border-box;
 
     font-size: 15px;
-
     margin-bottom: 15px;
 }
 
 .discountSubmit {
     width: 100%;
-
     padding: 13px;
 
     background-color: #B96A32;
-
     color: white;
 
     border: none;
-
     border-radius: 8px;
 
     font-family: 'Fredoka', sans-serif;
-
     font-size: 17px;
 
     cursor: pointer;
@@ -1733,7 +1727,6 @@ nav a:focus-visible {
     font-size: 13px;
     margin-top: 15px;
 }
-
 
 /* Mobile popup */
 @media (max-width: 480px) {
