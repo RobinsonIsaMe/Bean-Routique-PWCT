@@ -306,6 +306,91 @@
 
             });
 
+            
+// First-Time Visitor Discount Popup
+
+// Check whether the visitor has already seen the popup
+if (!localStorage.getItem("beanBoutiqueDiscountSeen")) {
+
+    // Show popup after 1 second
+    setTimeout(function () {
+
+        $("#discountPopup").css("display", "flex").hide().fadeIn(400);
+
+    }, 1000);
+
+}
+
+
+// Close popup
+$("#closeDiscount").click(function () {
+
+    $("#discountPopup").fadeOut(400);
+
+    // Remember that the visitor has seen it
+    localStorage.setItem("beanBoutiqueDiscountSeen", "true");
+
+});
+
+
+// Close popup when clicking outside the box
+$("#discountPopup").click(function (event) {
+
+    if (event.target === this) {
+
+        $("#discountPopup").fadeOut(400);
+
+        localStorage.setItem("beanBoutiqueDiscountSeen", "true");
+
+    }
+
+});
+
+
+// Discount form submission
+$("#discountForm").submit(function (event) {
+
+    event.preventDefault();
+
+    const email = $("#discountEmail").val();
+
+    if (email) {
+
+        $("#discountFormContent").html(`
+
+            <h2>Thank You!</h2>
+
+            <div class="discountOffer">
+                <span>10%</span>
+                <p>YOUR WELCOME DISCOUNT</p>
+            </div>
+
+            <p>
+                Thank you for joining Bean Boutique!
+                Enjoy your first-order discount.
+            </p>
+
+            <button class="discountSubmit" id="finishDiscount">
+                Continue Exploring
+            </button>
+
+        `);
+
+        localStorage.setItem("beanBoutiqueDiscountSeen", "true");
+
+    }
+
+});
+
+
+// Finish discount popup
+$(document).on("click", "#finishDiscount", function () {
+
+    $("#discountPopup").fadeOut(400);
+
+});
+
+
         });
 
     </script>
